@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Árbol Binario</title>
+</head>
+<body>
+    <h1>Árbol Binario</h1>
+
+    <!-- Botón único para generar ejemplo de árbol y mostrar toda la información -->
+    <form action="/generar_arbol" method="get">
+        <button type="submit">Generar árbol de ejemplo</button>
+    </form>
+
+    <hr>
+
+    <!-- Insertar valor -->
+    <form action="/insertar" method="post">
+        <label>Valor a insertar:</label>
+        <input type="number" name="valor" required>
+        <button type="submit">Insertar</button>
+    </form>
+
+    <!-- Eliminar valor -->
+    <form action="/eliminar" method="post">
+        <label>Valor a eliminar:</label>
+        <input type="number" name="valor" required>
+        <button type="submit">Eliminar</button>
+    </form>
+
+    <!-- Buscar valor -->
+    <form action="/buscar" method="post">
+        <label>Valor a buscar:</label>
+        <input type="number" name="valor" required>
+        <button type="submit">Buscar</button>
+    </form>
+
+    <form action="/verificar_espejo" method="get">
+        <button type="submit">Verificar si el árbol es espejo</button>
+    </form>
+    <form action="/mostrar_datos" method="get">
+        <button type="submit">Mostrar Datos</button>
+    </form>
+    <hr>
+
+    <h2>Resultado:</h2>
+    <pre>{{ mensaje }}</pre>
+
+    <h2>Recorrido InOrden:</h2>
+    <pre>{{ inorden }}</pre>
+
+    <h2>Estructura del Árbol:</h2>
+    <pre>{{ estructura }}</pre>
+</body>
+</html>
